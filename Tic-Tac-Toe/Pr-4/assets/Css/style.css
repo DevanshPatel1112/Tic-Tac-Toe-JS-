@@ -1,0 +1,38 @@
+*{
+    margin: 0;
+    /* padding: 0; */
+    box-sizing: border-box;
+    list-style: none;
+}
+
+body{
+    text-align: center;
+    background: #40434E;
+    color: #ffffff;
+}
+
+.container{
+    height: 70vh;
+}
+
+.gameBoard{
+    height: 60vmin;
+}
+
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    background: #AD343E !important;
+    color: #231C07;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+    border-radius: 10px;
+}
+
+.box:hover{
+    background: #b42430 !important;
+}
+
+.resetBtn{
+    background-color: #04E762 !important;
+}
